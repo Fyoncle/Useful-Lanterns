@@ -62,4 +62,4 @@ The renderer of this mod was written with the assist of [Claude AI](https://clau
 
 </div>
 
-[![Kinetic Hosting](https://github.com/Fyoncle/Elysium-Days/blob/main/kinetic_banner.png?raw=true)](https://billing.kinetichosting.com/aff.php?aff=1616)
+[![Kinetic Hosting](https://raw.githubusercontent.com/Fyoncle/Elysium-Days/main/kinetic_banner.png)](https://billing.kinetichosting.com/aff.php?aff=1616)
