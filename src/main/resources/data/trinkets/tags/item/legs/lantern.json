@@ -70,6 +70,10 @@
     {
       "id": "enderscape:bulb_lantern",
       "required": false
+    },
+    {
+      "id": "infernalexp:glowlight_lantern",
+      "required": false
     }
   ]
 }

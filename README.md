@@ -33,6 +33,7 @@ This mod by default works with:
 - [Supplementaries Squared](https://modrinth.com/mod/supplementaries-squared)
 - [[Let's Do] Meadow](https://modrinth.com/mod/lets-do-meadow)
 - [Enderscape](https://modrinth.com/mod/enderscape)
+- [Infernal Expansion Redux](https://modrinth.com/mod/infernal-expansion-redux)
 
 <div align="center">
 
